@@ -1,0 +1,11 @@
+:root {
+    --bg: #0a0e17;
+    --bg-card: #111827;
+    --border: rgba(0, 240, 255, 0.08);
+    --text: #e8edf5;
+    --text-muted: #7a8ba8;
+    --accent: #00f0ff;
+    --accent-secondary: #ff2d75;
+    --font-display: 'Space Grotesk', system-ui, sans-serif;
+    --font-body: 'Inter', system-ui, sans-serif;
+}
