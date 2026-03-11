@@ -116,3 +116,44 @@ body {
     transform: scale(1.06);
     filter: saturate(1.1);
 }
+
+.game-info { position: relative; }
+
+.game-meta {
+    display: flex; align-items: center; gap: 16px; margin-bottom: 16px;
+}
+
+.game-genre {
+    font-size: 0.65rem; font-weight: 600; color: var(--accent);
+    text-transform: uppercase; letter-spacing: 0.18em;
+}
+
+.game-year {
+    font-size: 0.65rem; font-weight: 500; color: var(--text-muted);
+    letter-spacing: 0.1em;
+}
+
+.game-title {
+    font-family: var(--font-display); font-size: clamp(1.5rem, 2.5vw, 2rem);
+    font-weight: 600; margin-bottom: 16px; letter-spacing: -0.01em;
+    line-height: 1.2;
+}
+
+.game-desc {
+    font-size: 0.9rem; font-weight: 300; color: var(--text-muted);
+    line-height: 1.8; margin-bottom: 24px;
+}
+
+.game-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.tag {
+    font-size: 0.62rem; font-weight: 600; color: var(--text-muted);
+    text-transform: uppercase; letter-spacing: 0.12em;
+    padding: 5px 14px; border: 1px solid var(--border);
+    background: transparent; transition: all 0.3s ease;
+}
+
+.game-card:hover .tag {
+    border-color: rgba(0, 240, 255, 0.2);
+    color: var(--accent);
+}
