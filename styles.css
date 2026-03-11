@@ -157,3 +157,19 @@ body {
     border-color: rgba(0, 240, 255, 0.2);
     color: var(--accent);
 }
+
+.footer {
+    padding: 48px 0; border-top: 1px solid var(--border);
+    background: var(--bg-card);
+}
+
+.footer-inner { display: flex; align-items: center; justify-content: space-between; }
+.footer-text { font-size: 0.78rem; color: var(--text-muted); letter-spacing: 0.04em; }
+
+.footer-link {
+    font-size: 0.72rem; color: var(--text-muted); text-decoration: none;
+    text-transform: uppercase; letter-spacing: 0.14em; font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.footer-link:hover { color: var(--accent); }
